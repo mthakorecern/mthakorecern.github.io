@@ -268,3 +268,62 @@ hr.section-divider { margin: 0; border-top: 1px solid #e5e5e5; }
   .fade-in { opacity: 1; transform: none; transition: none; }
   html { scroll-behavior: auto; }
 }
+
+/* ==========================================================================
+   Academic | Personal mode switch
+   ========================================================================== */
+.site-nav .brand { margin-right: 1rem; }
+.site-nav ul { margin-left: auto; }
+.mode-switch {
+  display: inline-flex; border: 1px solid rgba(255,255,255,.35); border-radius: 999px;
+  padding: 2px; font-size: 13px; line-height: 1;
+}
+.mode-btn {
+  display: inline-flex; align-items: center; gap: .35rem;
+  padding: .4rem .8rem; border-radius: 999px; color: rgba(255,255,255,.8); font-weight: 600;
+  transition: background .2s, color .2s;
+}
+.mode-btn:hover { color: #fff; background: rgba(255,255,255,.12); }
+.mode-btn.active { background: #fff; color: var(--primary); }
+.mode-btn.active:hover { color: var(--primary); background: #fff; }
+@media (max-width: 991px) {
+  .nav-toggle { margin-left: auto; }
+}
+@media (max-width: 420px) {
+  .mode-btn span { display: none; }   /* icons only on very small phones */
+  .mode-btn { padding: .45rem .6rem; }
+}
+
+/* ==========================================================================
+   Personal mode pages
+   ========================================================================== */
+#personal-hero {
+  min-height: 420px; display: flex; align-items: flex-end;
+  background-image:
+    linear-gradient(180deg, rgba(0,0,0,.1), rgba(0,0,0,.6)),
+    url('../images/personal-header.jpg'),
+    linear-gradient(135deg, #13294B 0%, #5b3a7a 55%, #FF5F05 100%);
+}
+.interest-card { display: block; color: inherit; height: calc(100% - 1.5rem); }
+.interest-card:hover { color: inherit; transform: translateY(-3px); }
+.interest-card h3 { font-size: 1rem; margin-top: 0; }
+.interest-card p { font-size: .75rem; color: var(--muted); margin: 0; }
+.interest-img { aspect-ratio: 4 / 3; }
+
+.item-card { height: calc(100% - 1.5rem); }
+.item-card h3 { font-size: 1rem; margin-top: .25rem; }
+.item-card p { font-size: .75rem; color: var(--muted); }
+.item-img { aspect-ratio: 3 / 2; }
+.item-meta { font-size: .7rem; color: var(--muted); }
+
+.wide-ph { aspect-ratio: 21 / 9; border-radius: 4px; font-size: .9rem; }
+.embed-ph { aspect-ratio: 16 / 9; border-radius: 8px; font-size: .9rem; }
+
+.album { margin-bottom: 1.5rem; }
+.album-cover { aspect-ratio: 1 / 1; border-radius: 4px; transition: transform .2s; }
+.album:hover .album-cover { transform: scale(1.03); }
+.album-title { font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: .75rem; margin-top: .4rem; }
+
+.photo { margin-bottom: 1.5rem; }
+.photo-img { aspect-ratio: 1 / 1; border-radius: 4px; }
+.photo figcaption { font-size: .7rem; color: var(--muted); margin-top: .3rem; }
