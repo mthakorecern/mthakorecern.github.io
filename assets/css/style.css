@@ -261,8 +261,9 @@ hr.section-divider { margin: 0; border-top: 1px solid #e5e5e5; }
 .cv-frame { width: 100%; height: 80vh; border: 1px solid #ddd; border-radius: 4px; }
 
 /* ---------- Scroll fade-in ---------- */
-.fade-in { opacity: 0; transform: translateY(12px); transition: opacity .5s ease, transform .5s ease; }
-.fade-in.visible { opacity: 1; transform: none; }
+/* Only hide content when JS is running, so it can never get stuck invisible */
+.js .fade-in { opacity: 0; transform: translateY(12px); transition: opacity .5s ease, transform .5s ease; }
+.js .fade-in.visible { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) {
   .fade-in { opacity: 1; transform: none; transition: none; }
   html { scroll-behavior: auto; }
