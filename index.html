@@ -1,35 +1,338 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mitanshu Thakore</title>
-    <link rel="stylesheet" href="assets/css/style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mitanshu Thakore</title>
+  <meta name="description" content="Mitanshu Thakore — PhD student in experimental particle physics at the University of Wisconsin–Madison, working on the CMS experiment at CERN.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&family=Roboto:ital,wght@0,400;0,700;1,400&family=Roboto+Mono&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body>
-    <header>
-        <nav>
-            <a href="/">Home</a>
-            <a href="/research.html">Research</a>
-            <a href="/media.html">Media</a>
-            <a href="/cv.html">CV</a>
-            <a href="/contact.html">Contact</a>
-        </nav>
-    </header>
-    <section id="home">
-        <h1>Mitanshu Thakore</h1>
-        <p>Aspiring experimental particle physicist | PhD Student | Teaching Assistant</p>
-    </section>
-    <section id="about">
-        <h2 align="center">About Me</h2>
-        <p align="center">My name is <b>Mitanshu Thakore </b> (pronounced as <i>Mee-taan-shoe Thaa-core</i>). And <br> I am a PhD student at the University of Wisconsin - Madison. I work with <a href="https://www.hep.wisc.edu/tulikabose/">Prof. Tulika Bose</a> on the  <a href="https://cms.cern/">Compact Muon Solenoid (CMS) Experiment at CERN.</a></p>
-        <img src="assets/images/DSCF8427.JPG" alt="Profile Image" class="circular-image" 
-        align="left">
-        
-    </section>
-    
-    <script src="assets/js/main.js"></script>
+<body id="top">
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="site-nav">
+    <div class="container">
+      <a class="brand" href="#top">Mitanshu Thakore</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"><i class="fas fa-bars"></i></button>
+      <ul>
+        <li><a href="#about" data-target="about">Home</a></li>
+        <li><a href="#experience" data-target="experience">Experience</a></li>
+        <li><a href="#research" data-target="research">Research</a></li>
+        <li><a href="#teaching" data-target="teaching">Teaching</a></li>
+        <li><a href="#contact" data-target="contact">Contact</a></li>
+        <li class="nav-sep" aria-hidden="true"></li>
+        <li><a href="media.html">Talks &amp; Media</a></li>
+        <li><a href="cv.html">CV</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ================= HERO =================
+       Background: put a wide photo at assets/images/header.jpg (e.g. CMS detector, CERN, campus). -->
+  <section id="hero" class="hero-overlay">
+    <div class="container">
+      <h1 class="hero-title">Mitanshu Thakore</h1>
+      <p class="hero-lead">Experimental Particle Physics &middot; CMS &middot; [Placeholder: third interest]</p>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about" class="home-section">
+    <div class="container fade-in">
+      <div class="row">
+        <div class="col-12 col-lg-4">
+          <div id="profile">
+            <img class="portrait" src="assets/images/profile.jpg" alt="Mitanshu Thakore">
+            <h2>Mitanshu Thakore</h2>
+            <h3>PhD Student, Physics</h3>
+            <h3><a href="https://www.physics.wisc.edu/" target="_blank" rel="noopener">University of Wisconsin&ndash;Madison</a></h3>
+            <ul class="network-icon">
+              <li><a href="mailto:mthakore2@wisc.edu" title="Email"><i class="fas fa-envelope big-icon"></i></a></li>
+              <li><a href="#" title="INSPIRE-HEP (placeholder link)"><i class="ai ai-inspire big-icon"></i></a></li>
+              <li><a href="#" title="Google Scholar (placeholder link)"><i class="ai ai-google-scholar big-icon"></i></a></li>
+              <li><a href="#" title="ORCID (placeholder link)"><i class="ai ai-orcid big-icon"></i></a></li>
+              <li><a href="https://github.com/mthakorecern" target="_blank" rel="noopener" title="GitHub"><i class="fab fa-github big-icon"></i></a></li>
+              <li><a href="#" title="LinkedIn (placeholder link)"><i class="fab fa-linkedin big-icon"></i></a></li>
+              <li><a href="cv.html" title="CV"><i class="ai ai-cv big-icon"></i></a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-8 prose">
+          <h1>Biography</h1>
+          <p>My name is <b>Mitanshu Thakore</b> (pronounced <i>Mee-taan-shoe Thaa-core</i>). I am a PhD student in Physics at the
+            <a href="https://www.wisc.edu/" target="_blank" rel="noopener">University of Wisconsin&ndash;Madison</a>, working with
+            <a href="https://www.hep.wisc.edu/tulikabose/" target="_blank" rel="noopener">Prof. Tulika Bose</a> on the
+            <a href="https://cms.cern/" target="_blank" rel="noopener">Compact Muon Solenoid (CMS) experiment</a> at CERN.</p>
+          <p>[Placeholder: two or three sentences on your research — e.g. the physics you search for, the detector or trigger work you do, and the methods (statistics, machine learning, computing) you use.]</p>
+
+          <div class="row">
+            <div class="col-md-5">
+              <h3>Interests</h3>
+              <ul class="ul-interests">
+                <li>Experimental Particle Physics</li>
+                <li>[Placeholder: interest]</li>
+                <li>[Placeholder: interest]</li>
+                <li>[Placeholder: interest]</li>
+              </ul>
+            </div>
+            <div class="col-md-7">
+              <h3>Education</h3>
+              <ul class="ul-edu">
+                <li>
+                  <i class="fa-li fas fa-graduation-cap"></i>
+                  <p class="course">PhD Physics, [Expected YYYY]</p>
+                  <p class="institution">University of Wisconsin&ndash;Madison</p>
+                </li>
+                <li>
+                  <i class="fa-li fas fa-graduation-cap"></i>
+                  <p class="course">[Placeholder: degree], [YYYY]</p>
+                  <p class="institution">[Placeholder: institution]</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EXPERIENCE (timeline) =================
+       To add an entry: copy one <div class="row experience"> block.
+       First entry uses "tl-line blank" on top + "tl-dot fill"; last entry uses "tl-line blank" at the bottom.
+       Logos: replace the grey .ph-box div with <img class="exp-logo" src="assets/images/logos/....png" alt="..."> -->
+  <section id="experience" class="home-section">
+    <div class="container fade-in">
+      <div class="row">
+        <div class="col-12 col-lg-4 section-heading">
+          <h1>Experience</h1>
+        </div>
+        <div class="col-12 col-lg-8">
+
+          <div class="row experience no-gutters">
+            <div class="tl-col"><div class="tl-line blank"></div><div class="tl-dot fill"></div><div class="tl-line"></div></div>
+            <div class="col py-2 pl-3">
+              <div class="card"><div class="card-body d-flex flex-wrap" style="gap:1rem;">
+                <div class="exp-logo ph-box">CMS<br>logo</div>
+                <div style="flex:1;min-width:0;">
+                  <div class="exp-meta"><div>[Month YYYY] &ndash; Present</div><div>CERN / Madison, WI</div></div>
+                  <h4 class="exp-title">Graduate Research Assistant</h4>
+                  <h4 class="exp-company"><a href="https://cms.cern/" target="_blank" rel="noopener">CMS Collaboration</a>, University of Wisconsin&ndash;Madison</h4>
+                  <div class="card-text"><ul>
+                    <li>[Placeholder: physics analysis you work on]</li>
+                    <li>[Placeholder: detector / trigger / software service work]</li>
+                    <li>Advisor: <a href="https://www.hep.wisc.edu/tulikabose/" target="_blank" rel="noopener">Prof. Tulika Bose</a></li>
+                  </ul></div>
+                </div>
+              </div></div>
+            </div>
+          </div>
+
+          <div class="row experience no-gutters">
+            <div class="tl-col"><div class="tl-line"></div><div class="tl-dot"></div><div class="tl-line"></div></div>
+            <div class="col py-2 pl-3">
+              <div class="card"><div class="card-body d-flex flex-wrap" style="gap:1rem;">
+                <div class="exp-logo ph-box">UW<br>logo</div>
+                <div style="flex:1;min-width:0;">
+                  <div class="exp-meta"><div>[Month YYYY] &ndash; [Month YYYY]</div><div>Madison, WI</div></div>
+                  <h4 class="exp-title">Teaching Assistant</h4>
+                  <h4 class="exp-company"><a href="https://www.physics.wisc.edu/" target="_blank" rel="noopener">Department of Physics, UW&ndash;Madison</a></h4>
+                  <div class="card-text"><ul>
+                    <li>[Placeholder: course number and name]</li>
+                    <li>[Placeholder: labs / discussion sections / office hours]</li>
+                  </ul></div>
+                </div>
+              </div></div>
+            </div>
+          </div>
+
+          <div class="row experience no-gutters">
+            <div class="tl-col"><div class="tl-line"></div><div class="tl-dot"></div><div class="tl-line blank"></div></div>
+            <div class="col py-2 pl-3">
+              <div class="card"><div class="card-body d-flex flex-wrap" style="gap:1rem;">
+                <div class="exp-logo ph-box">Logo</div>
+                <div style="flex:1;min-width:0;">
+                  <div class="exp-meta"><div>[Month YYYY] &ndash; [Month YYYY]</div><div>[City, Country]</div></div>
+                  <h4 class="exp-title">[Placeholder: previous role]</h4>
+                  <h4 class="exp-company"><a href="#">[Placeholder: institution / lab]</a></h4>
+                  <div class="card-text"><ul>
+                    <li>[Placeholder: what you did]</li>
+                    <li>[Placeholder: result or skill]</li>
+                  </ul></div>
+                </div>
+              </div></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= RESEARCH =================
+       Each project has data-tags matching the filter buttons' data-filter values.
+       Images: replace the grey .ph-box with <img class="project-img" src="assets/images/projects/....jpg" alt="..."> -->
+  <section id="research" class="home-section">
+    <div class="container fade-in">
+      <div class="row">
+        <div class="col-12 col-lg-4 section-heading">
+          <h1>Research</h1>
+          <p>Selected projects</p>
+        </div>
+        <div class="col-12 col-lg-8">
+          <div class="btn-links d-flex flex-wrap" style="gap:.75rem;">
+            <a href="#" target="_blank" rel="noopener" class="btn btn-outline-primary"><i class="ai ai-inspire btn-icon"></i>INSPIRE-HEP</a>
+            <a href="#" target="_blank" rel="noopener" class="btn btn-outline-primary"><i class="ai ai-google-scholar btn-icon"></i>Google Scholar</a>
+            <a href="#" target="_blank" rel="noopener" class="btn btn-outline-primary"><i class="ai ai-arxiv btn-icon"></i>arXiv</a>
+            <a href="cv.html" class="btn btn-outline-primary"><i class="fas fa-file-lines btn-icon"></i>Full list in CV</a>
+          </div>
+
+          <div class="project-toolbar">
+            <div class="btn-group flex-wrap" role="group" aria-label="Filter projects">
+              <a href="#" data-filter="*" class="btn btn-primary active">All</a>
+              <a href="#" data-filter="analysis" class="btn btn-primary">Physics Analysis</a>
+              <a href="#" data-filter="detector" class="btn btn-primary">Detector &amp; Trigger</a>
+              <a href="#" data-filter="ml" class="btn btn-primary">Machine Learning</a>
+            </div>
+          </div>
+
+          <div class="project-item" data-tags="analysis ml">
+            <div class="row align-items-center">
+              <div class="col-12 col-md-6 order-md-2">
+                <h3 class="article-title"><a href="#">[Placeholder: Project title 1]</a></h3>
+                <div class="article-style">[Placeholder: one-line summary of the analysis, e.g. a search for new physics in a particular final state with CMS Run 3 data.]</div>
+                <span class="tag">Physics Analysis</span><span class="tag">Machine Learning</span>
+              </div>
+              <div class="col-12 col-md-6 order-md-1 mb-3 mb-md-0">
+                <div class="project-img ph-box">Project image<br>(16:10)</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-item" data-tags="detector">
+            <div class="row align-items-center">
+              <div class="col-12 col-md-6 order-md-2">
+                <h3 class="article-title"><a href="#">[Placeholder: Project title 2]</a></h3>
+                <div class="article-style">[Placeholder: one-line summary of trigger, detector, or calibration work.]</div>
+                <span class="tag">Detector &amp; Trigger</span>
+              </div>
+              <div class="col-12 col-md-6 order-md-1 mb-3 mb-md-0">
+                <div class="project-img ph-box">Project image<br>(16:10)</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-item" data-tags="ml detector">
+            <div class="row align-items-center">
+              <div class="col-12 col-md-6 order-md-2">
+                <h3 class="article-title"><a href="#">[Placeholder: Project title 3]</a></h3>
+                <div class="article-style">[Placeholder: one-line summary, e.g. ML for reconstruction or fast inference.]</div>
+                <span class="tag">Machine Learning</span><span class="tag">Detector &amp; Trigger</span>
+              </div>
+              <div class="col-12 col-md-6 order-md-1 mb-3 mb-md-0">
+                <div class="project-img ph-box">Project image<br>(16:10)</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TEACHING ================= -->
+  <section id="teaching" class="home-section">
+    <div class="container fade-in">
+      <div class="row">
+        <div class="col-12 col-lg-4 section-heading">
+          <h1>Teaching</h1>
+        </div>
+        <div class="col-12 col-lg-8 prose">
+          <p>Teaching Assistant at UW&ndash;Madison:</p>
+          <ul>
+            <li>[Placeholder: PHYSICS ###, Course name, Semester YYYY]</li>
+            <li>[Placeholder: PHYSICS ###, Course name, Semester YYYY]</li>
+          </ul>
+          <p>Outreach &amp; mentoring:</p>
+          <ul>
+            <li>[Placeholder: outreach event, place, date]</li>
+            <li>[Placeholder: mentoring / summer school, date]</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CV BAND =================
+       Background: put a photo at assets/images/footer.jpg -->
+  <section id="cv-band" class="hero-overlay">
+    <div class="container">
+      <h1 class="hero-title">Bio</h1>
+      <p class="hero-lead">[Placeholder: one-line tagline]</p>
+      <p><a href="cv.html" class="btn btn-outline-light btn-lg"><i class="fas fa-info mr-2"></i>CV</a></p>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact" class="home-section">
+    <div class="container fade-in">
+      <div class="row">
+        <div class="col-12 col-lg-4 section-heading">
+          <h1>Contact</h1>
+        </div>
+        <div class="col-12 col-lg-8">
+          <ul class="contact-list">
+            <li><i class="fa-li fas fa-paper-plane fa-2x"></i><a href="mailto:mthakore2@wisc.edu">mthakore2@wisc.edu</a></li>
+            <li><i class="fa-li fas fa-university fa-2x"></i><a href="https://www.physics.wisc.edu/" target="_blank" rel="noopener">UW&ndash;Madison Physics</a></li>
+            <li><i class="fa-li fas fa-map-marker-alt fa-2x"></i><span>[Placeholder: Room ###], Chamberlin Hall, 1150 University Ave, Madison, WI 53706, USA</span></li>
+          </ul>
+          <div class="map-embed">
+            <iframe title="Location map: Chamberlin Hall, Madison, WI" width="100%" height="220" style="border:0;display:block;" loading="lazy"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=-89.4095%2C43.0705%2C-89.4015%2C43.0750&amp;layer=mapnik&amp;marker=43.0728%2C-89.4055"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ACKNOWLEDGEMENT LOGOS =================
+       Replace each grey box with <img src="assets/images/logos/....png" alt="..." class="footer-logo"> inside the <a>. -->
+  <hr class="section-divider">
+  <div class="footer-logos">
+    <p class="footer-logos-acknowledgement">[Placeholder: I gratefully acknowledge support from:]</p>
+    <div class="footer-logos-groups">
+      <div class="footer-logos-group">
+        <p class="footer-logos-label">Funding</p>
+        <div class="footer-logos-row">
+          <a href="#" class="footer-logo-link"><div class="footer-logo ph-box">Funder logo</div></a>
+          <a href="#" class="footer-logo-link"><div class="footer-logo ph-box">Funder logo</div></a>
+        </div>
+      </div>
+      <div class="footer-logos-divider"></div>
+      <div class="footer-logos-group">
+        <p class="footer-logos-label">Collaborations</p>
+        <div class="footer-logos-row">
+          <a href="https://cms.cern/" target="_blank" rel="noopener" class="footer-logo-link"><div class="footer-logo ph-box">CMS logo</div></a>
+          <a href="https://home.cern/" target="_blank" rel="noopener" class="footer-logo-link"><div class="footer-logo ph-box">CERN logo</div></a>
+          <a href="https://www.wisc.edu/" target="_blank" rel="noopener" class="footer-logo-link"><div class="footer-logo ph-box">UW logo</div></a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <hr class="section-divider">
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; Mitanshu Thakore <span id="year">2026</span> &middot; Hosted on GitHub Pages</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
