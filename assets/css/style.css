@@ -389,3 +389,7 @@ body.mode-personal,
 body.mode-personal *:not(i):not(.fa):not(.fas):not(.far):not(.fab):not(.ai) {
   font-family: 'Lato', sans-serif !important;
 }
+
+/* Antiparticle bar (e.g. b-bar, tau-bar) */
+.ovl { text-decoration: overline; }
+.schools li { font-size: .8rem; margin-bottom: .3rem; }
