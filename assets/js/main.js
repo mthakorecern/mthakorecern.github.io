@@ -55,6 +55,24 @@ document.addEventListener('DOMContentLoaded', function () {
     faders.forEach(function (el) { el.classList.add('visible'); });
   }
 
+  // Lightbox for photo galleries
+  var lb = document.getElementById('lightbox');
+  if (lb) {
+    var lbImg = lb.querySelector('img'), lbCap = lb.querySelector('.lightbox-caption');
+    var closeLb = function () { lb.hidden = true; lbImg.src = ''; };
+    document.querySelectorAll('.lightbox-link').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        e.preventDefault();
+        lbImg.src = a.getAttribute('href');
+        lbImg.alt = a.dataset.caption || '';
+        lbCap.textContent = a.dataset.caption || '';
+        lb.hidden = false;
+      });
+    });
+    lb.addEventListener('click', function (e) { if (e.target !== lbImg) closeLb(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeLb(); });
+  }
+
   // Footer year
   var yr = document.getElementById('year');
   if (yr) yr.textContent = new Date().getFullYear();

@@ -1,0 +1,107 @@
+---
+# Food photo captions — write a caption between the quotes for each photo.
+# Leave it empty ("") for no caption. New photos you add to assets/images/food/
+# show up automatically; add a line here for them when you want a caption.
+captions:
+  "20260529_183858-COLLAGE.jpg": ""
+  "3bf5a6af-b525-433e-816e-a31e379528e5.jpg": ""
+  "6c2a4f61-be38-42f6-94f4-46afc45465f0.jpg": ""
+  "bfa894fe-4f99-40c5-b2c7-cbfe722ddf7a.jpg": ""
+  "IMG_20250325_202423.jpg": ""
+  "PXL_20241008_012121645.jpg": ""
+  "PXL_20241201_201623755.jpg": ""
+  "PXL_20250126_014802501.jpg": ""
+  "PXL_20251101_165408022.jpg": ""
+  "PXL_20251128_015532066.jpg": ""
+  "PXL_20251218_212411214.jpg": ""
+  "PXL_20260529_201941193.NIGHT.jpg": ""
+  "PXL_20260704_120014712.NIGHT~2.jpg": ""
+  "PXL_20261031_201627900.jpg": ""
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food | Mitanshu Thakore</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&family=Roboto:ital,wght@0,400;0,700;1,400&family=Roboto+Mono&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=6">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="mode-personal">
+
+  <nav class="site-nav">
+    <div class="container">
+      <a class="brand" href="personal.html">Mitanshu Thakore</a>
+      <div class="mode-switch" role="group" aria-label="Site mode"><a href="index.html" class="mode-btn"><i class="fas fa-graduation-cap"></i><span>Academic</span></a><a href="personal.html" class="mode-btn active" aria-current="page"><i class="fas fa-mug-hot"></i><span>Personal</span></a></div>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"><i class="fas fa-bars"></i></button>
+      <ul>
+        <li><a href="personal.html">Home</a></li>
+        <li><a href="travels.html">Travels</a></li>
+        <li><a class="active" href="food.html">Food</a></li>
+        <li><a href="music.html">Music</a></li>
+        <li><a href="photography.html">Photography</a></li>
+        <li><a href="musings.html">Musings</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>Food</h1>
+      <p>[Placeholder: a sentence about food &mdash; what you love to cook, eat, or discover.]</p>
+    </div>
+  </section>
+
+  <!-- Gallery: every image in assets/images/food/ is listed automatically by GitHub Pages (Jekyll)
+       when the site builds. Captions are set in the "captions:" list at the very top of this file.
+       Note: this list only fills in on the live site, not when previewing the files locally. -->
+  <section class="pb-5">
+    <div class="container">
+      {% assign food_photos = site.static_files | where_exp: "f", "f.path contains '/assets/images/food/'" | sort_natural: "name" %}
+      {% assign shown = 0 %}
+      <div class="row">
+        {% for photo in food_photos %}
+          {% assign ext = photo.extname | downcase %}
+          {% if ext == ".jpg" or ext == ".jpeg" or ext == ".png" or ext == ".webp" or ext == ".gif" %}
+          {% assign shown = shown | plus: 1 %}
+          {% assign caption = page.captions[photo.name] %}
+        <div class="col-6 col-md-4">
+          <figure class="photo">
+            <a href="{{ photo.path | relative_url }}" class="lightbox-link" data-caption="{{ caption | escape }}">
+              <img class="photo-img" src="{{ photo.path | relative_url }}" alt="{% if caption and caption != "" %}{{ caption | escape }}{% else %}Food photo{% endif %}" loading="lazy">
+            </a>
+            {% if caption and caption != "" %}<figcaption>{{ caption | escape }}</figcaption>{% endif %}
+          </figure>
+        </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+      {% if shown == 0 %}
+      <p class="text-muted">Photos coming soon.</p>
+      {% endif %}
+    </div>
+  </section>
+
+  <!-- Lightbox (click a photo to enlarge) -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" aria-label="Close">&times;</button>
+    <img alt="">
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <hr class="section-divider">
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; Mitanshu Thakore <span id="year">2026</span> &middot; Hosted on GitHub Pages</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js?v=4"></script>
+</body>
+</html>
