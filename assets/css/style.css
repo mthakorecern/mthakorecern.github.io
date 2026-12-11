@@ -91,7 +91,7 @@ img { max-width: 100%; height: auto; display: block; }
 .nav-toggle {
   display: none; background: none; border: 0; color: #fff; font-size: 1.3rem; cursor: pointer;
 }
-@media (max-width: 991px) {
+@media (max-width: 1199px) {
   :root { --nav-h: 56px; }
   .nav-toggle { display: block; }
   .site-nav ul { display: none; width: 100%; flex-direction: column; align-items: flex-start; padding-bottom: .5rem; }
@@ -287,7 +287,7 @@ hr.section-divider { margin: 0; border-top: 1px solid #e5e5e5; }
 .mode-btn:hover { color: #fff; background: rgba(255,255,255,.12); }
 .mode-btn.active { background: #fff; color: var(--primary); }
 .mode-btn.active:hover { color: var(--primary); background: #fff; }
-@media (max-width: 991px) {
+@media (max-width: 1199px) {
   .nav-toggle { margin-left: auto; }
 }
 @media (max-width: 420px) {
