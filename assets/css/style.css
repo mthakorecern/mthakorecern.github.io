@@ -327,3 +327,7 @@ hr.section-divider { margin: 0; border-top: 1px solid #e5e5e5; }
 .photo { margin-bottom: 1.5rem; }
 .photo-img { aspect-ratio: 1 / 1; border-radius: 4px; }
 .photo figcaption { font-size: .7rem; color: var(--muted); margin-top: .3rem; }
+
+/* Spotify button (Music page) */
+.btn-spotify { background: #1DB954; border-color: #1DB954; color: #fff; border-radius: 999px; font-weight: 700; font-size: .85rem; padding: .5rem 1.2rem; }
+.btn-spotify:hover, .btn-spotify:focus { background: #1ed760; border-color: #1ed760; color: #fff; }
