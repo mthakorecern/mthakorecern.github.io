@@ -371,3 +371,12 @@ hr.section-divider { margin: 0; border-top: 1px solid #e5e5e5; }
   position: absolute; top: .8rem; right: 1.2rem; background: none; border: 0;
   color: #fff; font-size: 2.2rem; line-height: 1; cursor: pointer;
 }
+
+/* Spotify embeds (Music page) */
+.spotify-embed { width: 100%; border: 0; border-radius: 12px; display: block; }
+.top-tracks { list-style: none; padding: 0; margin: 0; }
+.top-track { display: flex; align-items: center; gap: .8rem; margin-bottom: .6rem; }
+.top-rank {
+  flex: 0 0 2rem; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 1.3rem;
+  color: var(--primary); text-align: center;
+}
