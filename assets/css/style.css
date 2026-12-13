@@ -237,8 +237,8 @@ hr.section-divider { margin: 0; border-top: 1px solid #e5e5e5; }
 .footer-logos-label {
   color: #777; font-size: .7rem; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: .4rem;
 }
-.footer-logos-row { display: flex; justify-content: center; align-items: center; gap: .8rem; flex-wrap: wrap; }
-.footer-logo { height: 45px; width: auto; opacity: .85; transition: opacity .2s; }
+.footer-logos-row { display: flex; justify-content: center; align-items: center; gap: 2rem; flex-wrap: wrap; }
+.footer-logo { height: 80px; width: auto; opacity: .85; transition: opacity .2s; }
 .footer-logo:hover { opacity: 1; }
 .footer-logo.ph-box { width: 90px; }
 .site-footer { padding: 1.5rem 0; }
